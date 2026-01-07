@@ -1,0 +1,23 @@
+# LLM API Cookbook Requirements
+
+# OpenAI SDK
+openai>=1.12.0
+
+# Anthropic SDK
+anthropic>=0.18.0
+
+# Google Generative AI SDK
+google-generativeai>=0.3.0
+
+# LiteLLM - Unified interface for all LLM APIs
+litellm>=1.17.0
+
+# Utility libraries
+python-dotenv>=1.0.0
+httpx>=0.26.0
+requests>=2.31.0
+Pillow>=10.0.0
+
+# Optional but recommended
+jupyter>=1.0.0
+ipykernel>=6.25.0
